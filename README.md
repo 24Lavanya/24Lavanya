@@ -1,23 +1,43 @@
-# Hi there! 👋
+# Lavanya Laxmi
 
-I'm Lavanya, a Software Engineer with experience building scalable web applications and fintech solutions using modern technologies.
+**Frontend Engineer · Creative Development**  
+React · Next.js · TypeScript · GSAP · Framer Motion
 
-## 🔧 Technologies & Tools
-- Frontend: React.js, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS
-- State Management: Redux Toolkit, React Query
-- Backend: Node.js, Express.js
-- Database: MongoDB, MySQL
-- Tools: Git, Postman, Firebase
+I build interactive web experiences that bring design and engineering together.
 
-## 🌱 Currently Focused On
-Improving frontend architecture, performance optimization, scalable system design, and building clean user-centric products.
+With experience developing fintech products, I now focus on creating visually engaging digital experiences through motion, animation and thoughtful interactions.
 
-## 💼 Experience
-Currently working at a startup, building fintech solutions and production-grade applications while solving real-world engineering challenges.
+[LinkedIn](https://www.linkedin.com/in/lavanya-laxmi) · [Portfolio](YOUR_PORTFOLIO_URL)
 
-## 📌 Repositories
-Feel free to explore my repositories to see projects, experiments, and development work.
+---
 
-## 📫 Get in Touch
-- **Email:** laxmilavanya364@gmail.com  
-- **LinkedIn:** www.linkedin.com/in/lavanya-laxmi
+### Stack
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript |
+| Styling | Tailwind CSS, HTML, CSS |
+| Motion & Interaction | GSAP, Framer Motion |
+| UI Libraries | MUI, shadcn/ui |
+| State & Data | Redux Toolkit, React Query |
+| Backend | Node.js, Express.js |
+| Databases | MongoDB, MySQL |
+| Tools | Git, Postman, Firebase |
+
+### How I build
+
+- **Visual storytelling** — Turning ideas into engaging digital experiences.
+- **Motion with purpose** — Using animation to guide attention and create meaningful interactions.
+- **Performance** — Keeping rich visual experiences smooth and responsive.
+- **Clean architecture** — Building reusable, maintainable frontend systems.
+- **Attention to detail** — Caring about transitions, timing, spacing and the smallest interactions.
+
+### Background
+
+Previously worked on fintech products, building complex interfaces and data-driven workflows.
+
+Currently exploring creative frontend development, advanced GSAP animations, scroll-driven storytelling and immersive web experiences.
+
+---
+
+*Curiosity fuels creativity. Engineering brings it to life.*
