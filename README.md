@@ -7,7 +7,7 @@ I build interactive web experiences that bring design and engineering together.
 
 With experience developing fintech products, I now focus on creating visually engaging digital experiences through motion, animation and thoughtful interactions.
 
-[LinkedIn](https://www.linkedin.com/in/lavanya-laxmi) · [Portfolio](YOUR_PORTFOLIO_URL)
+[LinkedIn](https://www.linkedin.com/in/lavanya-laxmi) · [Portfolio](https://portfolio24-a.vercel.app/)
 
 ---
 
